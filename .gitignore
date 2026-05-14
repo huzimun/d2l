@@ -1,0 +1,12 @@
+# 示例通用忽略
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.idea/
+.vscode/
+mxnet
+paddle
+tensorflow
+d2l-zh-pytorch.pdf
