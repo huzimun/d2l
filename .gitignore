@@ -9,8 +9,4 @@ dist/
 mxnet
 paddle
 tensorflow
-d2l-zh-pytorch.pdf
-.pgn
-.jpg
-.svg
-.tiff
+# d2l-zh-pytorch.pdf
